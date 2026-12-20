@@ -1,26 +1,365 @@
 @import "tailwindcss";
 
+/* ==========================================================================
+   Design Tokens — Kavi Interior Designer
+   Warm, earthy, trustworthy. 30 years of craft.
+   ========================================================================== */
+
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  /* Fonts */
+  --font-sans: var(--font-sans), system-ui, -apple-system, sans-serif;
+  --font-serif: var(--font-serif), Georgia, serif;
+  --font-tamil: var(--font-tamil), "Noto Sans Tamil", sans-serif;
+  --font-tamil-serif: var(--font-tamil-serif), "Noto Serif Tamil", Georgia, serif;
+
+  /* Colour palette */
+  --color-bg: #fdfaf6;
+  --color-surface: #ffffff;
+  --color-surface-muted: #f5f0ea;
+  --color-text: #1c1917;
+  --color-text-muted: #78716c;
+  --color-primary: #5c3d2e;
+  --color-primary-hover: #4a3022;
+  --color-accent: #b8860b;
+  --color-accent-hover: #9a7209;
+  --color-border: #e7e0d8;
+  --color-border-strong: #c4b8ab;
+  --color-success: #166534;
+  --color-success-bg: #dcfce7;
+  --color-warning: #92400e;
+  --color-warning-bg: #fef3c7;
+  --color-error: #991b1b;
+  --color-error-bg: #fee2e2;
+  --color-whatsapp: #25d366;
+  --color-whatsapp-hover: #1da851;
+  --color-call: #2563eb;
+  --color-call-hover: #1d4ed8;
+
+  /* Shadows */
+  --shadow-sm: 0 1px 2px 0 rgba(28, 25, 23, 0.05);
+  --shadow-md: 0 4px 6px -1px rgba(28, 25, 23, 0.07), 0 2px 4px -2px rgba(28, 25, 23, 0.05);
+  --shadow-lg: 0 10px 15px -3px rgba(28, 25, 23, 0.08), 0 4px 6px -4px rgba(28, 25, 23, 0.04);
+  --shadow-card: 0 1px 3px 0 rgba(28, 25, 23, 0.06), 0 1px 2px -1px rgba(28, 25, 23, 0.06);
+
+  /* Border radius */
+  --radius-sm: 0.375rem;
+  --radius-md: 0.5rem;
+  --radius-lg: 0.75rem;
+  --radius-xl: 1rem;
+  --radius-full: 9999px;
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+@theme {
+  --font-sans: var(--font-sans), system-ui, -apple-system, sans-serif;
+  --font-serif: var(--font-serif), Georgia, serif;
+  --font-tamil: var(--font-tamil), "Noto Sans Tamil", sans-serif;
+  --font-tamil-serif: var(--font-tamil-serif), "Noto Serif Tamil", Georgia, serif;
+
+  --color-bg: #fdfaf6;
+  --color-surface: #ffffff;
+  --color-surface-muted: #f5f0ea;
+  --color-text: #1c1917;
+  --color-text-muted: #78716c;
+  --color-primary: #5c3d2e;
+  --color-primary-hover: #4a3022;
+  --color-accent: #b8860b;
+  --color-accent-hover: #9a7209;
+  --color-border: #e7e0d8;
+  --color-border-strong: #c4b8ab;
+  --color-success: #166534;
+  --color-success-bg: #dcfce7;
+  --color-warning: #92400e;
+  --color-warning-bg: #fef3c7;
+  --color-error: #991b1b;
+  --color-error-bg: #fee2e2;
+  --color-whatsapp: #25d366;
+  --color-whatsapp-hover: #1da851;
+  --color-call: #2563eb;
+  --color-call-hover: #1d4ed8;
+
+  --shadow-sm: 0 1px 2px 0 rgba(28, 25, 23, 0.05);
+  --shadow-md: 0 4px 6px -1px rgba(28, 25, 23, 0.07), 0 2px 4px -2px rgba(28, 25, 23, 0.05);
+  --shadow-lg: 0 10px 15px -3px rgba(28, 25, 23, 0.08), 0 4px 6px -4px rgba(28, 25, 23, 0.04);
+  --shadow-card: 0 1px 3px 0 rgba(28, 25, 23, 0.06), 0 1px 2px -1px rgba(28, 25, 23, 0.06);
+
+  --radius-sm: 0.375rem;
+  --radius-md: 0.5rem;
+  --radius-lg: 0.75rem;
+  --radius-xl: 1rem;
+  --radius-full: 9999px;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+/* ==========================================================================
+   Reduced Motion
+   ========================================================================== */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
   }
 }
 
+/* ==========================================================================
+   Base Styles
+   ========================================================================== */
+:focus-visible {
+  outline: 2px solid var(--color-primary);
+  outline-offset: 2px;
+}
+
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-color: var(--color-bg);
+  color: var(--color-text);
+  overflow-x: hidden;
+}
+
+/* ==========================================================================
+   Typography Utilities
+   ========================================================================== */
+.font-serif {
+  font-family: var(--font-serif);
+}
+
+.font-tamil {
+  font-family: var(--font-tamil);
+  line-height: 1.7;
+}
+
+.font-tamil-serif {
+  font-family: var(--font-tamil-serif);
+  line-height: 1.5;
+}
+
+/* Display and Headings */
+h1,
+h2,
+h3,
+h4 {
+  font-family: var(--font-serif);
+  letter-spacing: -0.02em;
+}
+
+:lang(ta) h1,
+:lang(ta) h2,
+:lang(ta) h3,
+:lang(ta) h4 {
+  font-family: var(--font-tamil-serif);
+  letter-spacing: normal;
+  line-height: 1.4;
+}
+
+/* ==========================================================================
+   Quanta Character Rig Animations (GPU transform & opacity ONLY)
+   Zero layout/paint properties. Paused off-screen, hidden, or reduced-motion.
+   ========================================================================== */
+@keyframes quanta-blink {
+  0%,
+  92%,
+  100% {
+    transform: scaleY(1);
+  }
+  96% {
+    transform: scaleY(0.08);
+  }
+}
+
+@keyframes quanta-wave-right {
+  0%,
+  100% {
+    transform: rotate(0deg);
+  }
+  25% {
+    transform: rotate(-28deg) translate3d(2px, -2px, 0);
+  }
+  50% {
+    transform: rotate(-10deg) translate3d(1px, -1px, 0);
+  }
+  75% {
+    transform: rotate(-26deg) translate3d(2px, -2px, 0);
+  }
+}
+
+@keyframes quanta-wave-goodbye {
+  0%,
+  100% {
+    transform: rotate(-6deg);
+  }
+  50% {
+    transform: rotate(-26deg) translate3d(2px, -2px, 0);
+  }
+}
+
+@keyframes quanta-mic-pulse {
+  0% {
+    transform: scale(0.92);
+    opacity: 0.7;
+  }
+  70% {
+    transform: scale(1.16);
+    opacity: 0;
+  }
+  100% {
+    transform: scale(1.16);
+    opacity: 0;
+  }
+}
+
+@keyframes quanta-think-bob {
+  0%,
+  100% {
+    transform: translate3d(0, 0, 0);
+  }
+  50% {
+    transform: translate3d(0, -3px, 0);
+  }
+}
+
+@keyframes quanta-speak-beak {
+  0%,
+  100% {
+    transform: rotate(2deg);
+  }
+  50% {
+    transform: rotate(17deg);
+  }
+}
+
+@keyframes quanta-happy-hop {
+  0%,
+  100% {
+    transform: translate3d(0, 0, 0);
+  }
+  30% {
+    transform: translate3d(0, -6px, 0);
+  }
+  55% {
+    transform: translate3d(0, 0, 0);
+  }
+  75% {
+    transform: translate3d(0, -3px, 0);
+  }
+}
+
+@keyframes quanta-explain-gesture {
+  0%,
+  100% {
+    transform: rotate(-10deg) translate3d(2px, -1px, 0);
+  }
+  50% {
+    transform: rotate(-22deg) translate3d(3px, -2px, 0);
+  }
+}
+
+@keyframes quanta-shrug-wings {
+  0%,
+  100% {
+    transform: translate3d(0, -2px, 0);
+  }
+  50% {
+    transform: translate3d(0, -5px, 0);
+  }
+}
+
+/* Active state rules (only animate when data-quanta-animate="true") */
+.quanta-root[data-quanta-animate="true"] .quanta-eyelids {
+  animation: quanta-blink 4.5s ease-in-out infinite;
+}
+
+.quanta-root[data-quanta-animate="true"][data-quanta-state="greeting"] .quanta-wing-right {
+  animation: quanta-wave-right 1.4s ease-in-out infinite;
+}
+
+.quanta-root[data-quanta-animate="true"][data-quanta-state="goodbye"] .quanta-wing-right {
+  animation: quanta-wave-goodbye 1.6s ease-in-out infinite;
+}
+
+.quanta-root[data-quanta-animate="true"][data-quanta-state="listening"] .quanta-mic-ring {
+  animation: quanta-mic-pulse 1.5s cubic-bezier(0.2, 0.7, 0.4, 1) infinite;
+}
+
+.quanta-root[data-quanta-animate="true"][data-quanta-state="thinking"] .quanta-body-rig {
+  animation: quanta-think-bob 1.6s ease-in-out infinite;
+}
+
+.quanta-root[data-quanta-animate="true"][data-quanta-state="speaking"][data-quanta-streaming="true"]
+  .quanta-beak-lower {
+  animation: quanta-speak-beak 0.24s ease-in-out infinite;
+}
+
+.quanta-root[data-quanta-animate="true"][data-quanta-state="happy"] .quanta-body-rig {
+  animation: quanta-happy-hop 0.9s ease-out infinite;
+}
+
+.quanta-root[data-quanta-animate="true"][data-quanta-state="explaining"] .quanta-wing-right {
+  animation: quanta-explain-gesture 1.8s ease-in-out infinite;
+}
+
+.quanta-root[data-quanta-animate="true"][data-quanta-state="error"] .quanta-wings-group {
+  animation: quanta-shrug-wings 1.6s ease-in-out infinite;
+}
+
+/* Static Pose Overrides (always applied by state, preserved when paused or reduced motion!) */
+.quanta-root[data-quanta-state="greeting"] .quanta-head-rig {
+  transform: rotate(-5deg);
+}
+.quanta-root[data-quanta-state="greeting"] .quanta-wing-right {
+  transform: rotate(-18deg) translate3d(2px, -1px, 0);
+}
+
+.quanta-root[data-quanta-state="listening"] .quanta-head-rig {
+  transform: rotate(10deg);
+}
+.quanta-root[data-quanta-state="listening"] .quanta-mic-ring-static {
+  opacity: 0.75;
+  transform: scale(1);
+}
+
+.quanta-root[data-quanta-state="thinking"] .quanta-head-rig {
+  transform: rotate(-8deg) translate3d(0, -1px, 0);
+}
+
+.quanta-root[data-quanta-state="happy"] .quanta-body-rig {
+  transform: translate3d(0, -3px, 0);
+}
+.quanta-root[data-quanta-state="happy"] .quanta-wing-right {
+  transform: rotate(-12deg);
+}
+.quanta-root[data-quanta-state="happy"] .quanta-wing-left {
+  transform: rotate(12deg);
+}
+
+.quanta-root[data-quanta-state="explaining"] .quanta-wing-right {
+  transform: rotate(-20deg) translate3d(2px, -1px, 0);
+}
+.quanta-root[data-quanta-state="explaining"] .quanta-head-rig {
+  transform: rotate(3deg);
+}
+
+.quanta-root[data-quanta-state="error"] .quanta-head-rig {
+  transform: rotate(-10deg);
+}
+.quanta-root[data-quanta-state="error"] .quanta-wings-group {
+  transform: translate3d(0, -3px, 0);
+}
+
+.quanta-root[data-quanta-state="goodbye"] .quanta-wing-right {
+  transform: rotate(-20deg) translate3d(2px, -2px, 0);
+}
+
+.quanta-root[data-quanta-state="speaking"][data-quanta-animate="false"] .quanta-beak-lower {
+  transform: rotate(12deg);
+}
+
+/* Explicit zero-animation enforcement when paused or reduced-motion */
+.quanta-root[data-quanta-animate="false"] *,
+@media (prefers-reduced-motion: reduce) {
+  .quanta-root * {
+    animation: none !important;
+  }
 }

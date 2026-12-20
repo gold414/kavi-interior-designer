@@ -1,0 +1,242 @@
+{
+  "common": {
+    "siteName": "Kavi Interior Designer",
+    "tagline": "30 Years of Interior Design Excellence",
+    "language": "English",
+    "switchLanguage": "தமிழ்",
+    "loading": "Loading...",
+    "error": "Something went wrong",
+    "back": "Back",
+    "submit": "Submit",
+    "close": "Close",
+    "phone": "Phone",
+    "whatsapp": "WhatsApp",
+    "email": "Email"
+  },
+  "nav": {
+    "home": "Home",
+    "services": "Services",
+    "gallery": "Projects",
+    "designIdeas": "Photo Ideas",
+    "estimate": "Cost Estimator",
+    "about": "About",
+    "contact": "Contact",
+    "getEstimate": "Get Free Estimate",
+    "menu": "Menu",
+    "closeMenu": "Close menu"
+  },
+  "stickyBar": {
+    "call": "Call",
+    "whatsapp": "WhatsApp",
+    "estimate": "Free Estimate",
+    "ariaLabel": "Quick contact options"
+  },
+  "home": {
+    "hero": {
+      "badge": "30 Years of Craftsmanship • Tamil Nadu",
+      "title": "30 Years of Building Homes Tamil Families Love to Live In",
+      "subtitle": "Modular kitchens, wardrobes, TV units, false ceilings, and complete interiors crafted by dedicated in-house teams across Tamil Nadu.",
+      "cta": "Get Free Estimate",
+      "ctaSecondary": "View Our Projects",
+      "directCall": "Or call directly:",
+      "heroImageAlt": "Sample completed interior living room and woodwork design by Kavi Interior Designer"
+    },
+    "trustStrip": {
+      "item1Title": "30 Years Experience",
+      "item1Desc": "Three decades of continuous hands-on interior craftsmanship.",
+      "item2Title": "Dedicated Project Teams",
+      "item2Desc": "Experienced in-house teams allocated exclusively per project.",
+      "item3Title": "All Property Types",
+      "item3Desc": "Houses, apartments, offices, retail shops, and commercial showrooms.",
+      "item4Title": "Tamil Nadu & Beyond",
+      "item4Desc": "Serving all districts across Tamil Nadu and neighbouring South Indian states."
+    },
+    "services": {
+      "badge": "Confirmed Services",
+      "title": "Comprehensive Interior Design Solutions",
+      "subtitle": "Tailored woodwork, modern modular fittings, and complete turnkey execution for residential and commercial spaces.",
+      "viewAll": "Explore Detailed Service Specifications",
+      "residential": {
+        "title": "Residential Interiors",
+        "desc": "Complete living room, dining, bedroom, and kitchen interior solutions tailored to modern family living."
+      },
+      "commercial": {
+        "title": "Commercial Interiors",
+        "desc": "Functional, durable workspaces designed for offices, retail stores, and commercial showrooms."
+      },
+      "modularKitchen": {
+        "title": "Modular Kitchens",
+        "desc": "Ergonomic, moisture-resistant modular kitchens planned for everyday South Indian cooking needs."
+      },
+      "wardrobes": {
+        "title": "Wardrobes & Lofts",
+        "desc": "Floor-to-ceiling sliding wardrobes, hinged cupboards, and seamless loft storage units."
+      },
+      "falseCeiling": {
+        "title": "False Ceilings & Lighting",
+        "desc": "Clean gypsum ceiling profiles with energy-efficient concealed ambient LED lighting."
+      },
+      "tvUnit": {
+        "title": "TV Units & Showcases",
+        "desc": "Custom entertainment wall panels, floating consoles, and glass display showcases."
+      },
+      "painting": {
+        "title": "Interior & Exterior Painting",
+        "desc": "Thorough surface preparation, premium wall putty, and durable wash-resistant emulsion paints."
+      }
+    },
+    "projects": {
+      "badge": "Portfolio Highlights",
+      "title": "Recent Work Across Tamil Nadu",
+      "subtitle": "Browse sample room concepts and completed woodwork installations. Real client photographs will replace placeholders upon upload.",
+      "placeholderBadge": "Sample project (placeholder)",
+      "viewGallery": "View All Completed Projects",
+      "p1Title": "Contemporary Modular Kitchen",
+      "p1Category": "Modular Kitchen",
+      "p1Location": "Chennai",
+      "p2Title": "Master Bedroom Wardrobe & Loft",
+      "p2Category": "Wardrobes",
+      "p2Location": "Coimbatore",
+      "p3Title": "Gypsum False Ceiling with Cove Lighting",
+      "p3Category": "False Ceiling",
+      "p3Location": "Madurai",
+      "p4Title": "Fluted Panel TV Unit & Showcase",
+      "p4Category": "TV Units",
+      "p4Location": "Salem",
+      "p5Title": "Commercial Retail Showroom Interior",
+      "p5Category": "Commercial",
+      "p5Location": "Tiruchirappalli",
+      "p6Title": "Complete Apartment Living & Painting",
+      "p6Category": "Residential",
+      "p6Location": "Erode"
+    },
+    "process": {
+      "badge": "How It Works",
+      "title": "A Transparent, Step-by-Step Process",
+      "subtitle": "From initial enquiry to final handover, you know exactly what to expect at every stage.",
+      "measurementNotice": "Important: Final quotation is confirmed only after designer site measurement.",
+      "step1Title": "1. Enquiry & Consultation",
+      "step1Desc": "Contact us via phone call, WhatsApp, or our online form to share your space type, requirements, and preferred timeline.",
+      "step2Title": "2. Site Visit & Measurement",
+      "step2Desc": "Our designer visits your site in person to inspect conditions, discuss layout ideas, and take precise room measurements.",
+      "step3Title": "3. Itemized Quotation",
+      "step3Desc": "We prepare a detailed, itemized quotation listing description, quantity, dimensions, area (sq.ft.), material specs, and labour costs.",
+      "step4Title": "4. Customer Approval",
+      "step4Desc": "Review the detailed breakdown. Work begins only after you review, verify, and approve the sealed quotation.",
+      "step5Title": "5. Execution & WhatsApp Progress",
+      "step5Desc": "Our dedicated team executes work on site. You receive continuous progress updates through phone calls and WhatsApp photos until handover."
+    },
+    "estimatorTeaser": {
+      "badge": "Instant Price Calculator",
+      "title": "Planning Your Interior Budget?",
+      "subtitle": "Calculate an approximate cost range for your modular kitchen, wardrobe, false ceiling, or complete home in under 60 seconds.",
+      "cta": "Open Cost Estimator",
+      "disclaimer": "Approximate estimate. Final price depends on site measurement, materials and designer approval."
+    },
+    "whyChooseUs": {
+      "badge": "Why Kavi Interiors",
+      "title": "Built on 30 Years of Real Ground Experience",
+      "subtitle": "We don't rely on hype or hollow promises. Our business has grown steadily through honest craftsmanship, fair pricing, and reliable execution.",
+      "r1Title": "30 Years in the Field",
+      "r1Desc": "Three continuous decades of site experience handling complex layouts, materials, and architectural nuances.",
+      "r2Title": "Dedicated In-House Teams",
+      "r2Desc": "We assign dedicated, skilled teams directly to your project rather than passing work to unknown subcontractors.",
+      "r3Title": "Transparent Itemized Quotes",
+      "r3Desc": "Every quotation breaks down area, per-sq-ft rate, material grade, and labour so you know exactly where your budget goes.",
+      "r4Title": "Direct Calls & WhatsApp Proofs",
+      "r4Desc": "Stay informed throughout the project with direct phone communication and visual photo updates sent straight to your WhatsApp."
+    },
+    "coverage": {
+      "badge": "Service Coverage",
+      "title": "Serving Homes & Businesses Across Tamil Nadu",
+      "subtitle": "Our teams travel to project sites across all districts in Tamil Nadu and neighbouring South Indian states.",
+      "allDistricts": "All 38 Districts in Tamil Nadu",
+      "interstate": "Neighbouring South Indian States"
+    },
+    "faq": {
+      "badge": "Frequently Asked Questions",
+      "title": "Everything You Need to Know",
+      "subtitle": "Clear, honest answers about our quotation process, site measurements, service areas, and work progress.",
+      "draftNotice": "DRAFT FAQ for client review. Answers represent our standard verified business workflow.",
+      "q1": "How does the quotation process work?",
+      "a1": "After you contact us, our designer visits your site to inspect conditions and take physical measurements. We then provide an itemized quotation detailing the exact description, quantity, size, area (sq.ft.), per-sq-ft cost, material specifications, and labour costs.",
+      "q2": "Is the initial cost estimate on this website final?",
+      "a2": "No. Online estimates provide an approximate budget guide. The final quotation is confirmed only after our designer physically measures your site and confirms your specific material selections.",
+      "q3": "Does the designer visit my site before giving a quote?",
+      "a3": "Yes, absolutely. A physical site visit is an essential step in our process. It ensures measurements are accurate, structural conditions are checked, and there are no unexpected surprises later.",
+      "q4": "Which locations and types of properties do you handle?",
+      "a4": "We serve all districts across Tamil Nadu and neighbouring states. We work on independent houses, apartments, corporate offices, retail shops, and commercial showrooms.",
+      "q5": "How will I receive updates on the project progress?",
+      "a5": "We provide regular updates through phone calls and send real on-site progress photos directly to your WhatsApp at each milestone so you can monitor progress even if you are away.",
+      "q6": "What happens if I want to make changes during execution?",
+      "a6": "Any changes or additional requirements are discussed directly with your allocated team lead. We measure the scope, provide a written cost adjustment, and proceed only upon your approval."
+    },
+    "ctaForm": {
+      "badge": "Get Started",
+      "title": "Ready to Start Your Interior Project?",
+      "subtitle": "Share your requirements below for a free consultation and site measurement visit.",
+      "nameLabel": "Your Name",
+      "namePlaceholder": "Enter your full name",
+      "phoneLabel": "Mobile Number",
+      "phonePlaceholder": "e.g. 9876543210",
+      "serviceLabel": "Service Required",
+      "servicePlaceholder": "Select a service...",
+      "cityLabel": "City / Town",
+      "cityPlaceholder": "e.g. Chennai, Coimbatore, Madurai...",
+      "messageLabel": "Project Notes (Optional)",
+      "messagePlaceholder": "Tell us about your space (e.g. 3BHK flat, modular kitchen, approximate sq.ft.)",
+      "submitBtn": "Request Free Consultation",
+      "submittingBtn": "Submitting Request...",
+      "successTitle": "Enquiry Received Successfully!",
+      "successMessage": "Thank you! Our designer will review your details and contact you via phone or WhatsApp shortly to schedule your site visit.",
+      "privacyReassurance": "We respect your privacy. No spam. You will only receive a direct phone call or WhatsApp message regarding your project.",
+      "whatsappBtn": "Chat on WhatsApp Directly"
+    }
+  },
+  "services": {
+    "title": "Our Services",
+    "residential": "Residential Interiors",
+    "commercial": "Commercial Interiors",
+    "modularKitchen": "Modular Kitchens",
+    "wardrobes": "Wardrobes",
+    "falseCeiling": "False Ceilings",
+    "tvUnit": "TV Units & Showcases",
+    "painting": "Painting"
+  },
+  "estimate": {
+    "title": "Get a Cost Estimate",
+    "disclaimer": "Approximate estimate. Final price depends on site measurement, materials and designer approval.",
+    "roomType": "Room Type",
+    "area": "Area (sq. ft.)",
+    "calculate": "Calculate Estimate",
+    "result": "Estimated Range",
+    "contactForQuote": "Contact us for a detailed quotation"
+  },
+  "contact": {
+    "title": "Contact Us",
+    "name": "Your Name",
+    "phone": "Phone Number",
+    "message": "Message",
+    "send": "Send Enquiry",
+    "success": "Thank you! We will contact you shortly.",
+    "callUs": "Call Us",
+    "whatsappUs": "Chat on WhatsApp"
+  },
+  "gallery": {
+    "title": "Project Gallery",
+    "viewProject": "View Project",
+    "category": "Category",
+    "all": "All"
+  },
+  "footer": {
+    "servicesTitle": "Interior Services",
+    "coverageTitle": "Service Areas",
+    "coverageDesc": "Serving all districts across Tamil Nadu and neighbouring South Indian states. Dedicated teams allocated per project.",
+    "contactTitle": "Direct Inquiries",
+    "officeTitle": "Office & Workshop",
+    "privacy": "Privacy Policy",
+    "rights": "All rights reserved.",
+    "experience": "30 Years of Craftsmanship & Trust",
+    "disclaimer": "Cost calculations are approximate estimates. Final quotations are sealed after site measurements."
+  }
+}

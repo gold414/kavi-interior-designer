@@ -1,0 +1,19 @@
+{
+  "name": "Kavi Interior Designer Admin",
+  "short_name": "Kavi Admin",
+  "description": "Business operations and lead management platform for Kavi Interior Designer.",
+  "start_url": "/admin",
+  "scope": "/admin",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#FDFAF6",
+  "theme_color": "#5C3D2E",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "192x192 512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
